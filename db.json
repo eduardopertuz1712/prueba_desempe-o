@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Organizador Principal",
+      "email": "organizer@example.com",
+      "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+      "role": "organizer"
+    },
+    {
+      "id": "2",
+      "name": "Asistente",
+      "email": "attendee@example.com",
+      "password": "c21a4bb7a5ab73cd27daa23bef91bc9d75ba2689afecb4cc3fbf5d9b203eaa5d",
+      "role": "attendee"
+    },
+    {
+      "id": 3,
+      "name": "eduardo",
+      "email": "eduardo@gmail.com",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "attendee"
+    }
+  ],
+  "events": [
+    {
+      "id": "e096",
+      "title": "pendejo",
+      "description": "se consigue muy rapido",
+      "date": "2025-07-14",
+      "time": "11:14",
+      "venueId": null,
+      "capacity": 2,
+      "attendees": []
+    }
+  ],
+  "venues": [
+    {
+      "id": "ab16",
+      "name": "venezuela",
+      "location": "nose",
+      "capacity": 1
+    }
+  ]
+}
