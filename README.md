@@ -68,4 +68,3 @@ This project is an authentication system with two role types (administrator and 
   - Add new products
   - View product list
   - Delete products
-```
